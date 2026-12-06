@@ -31,4 +31,5 @@ void main() {
             Valor total: R$ %.2f
             Preço médio: R$ %.2f""", quantidadeProdutos, valorTotal, precoMedio);
 
+    scanner.close();
 }
